@@ -1,0 +1,813 @@
+
+Research and experimentation in the area of filtration is so vast and varied in character and line of approach, that it is diffieult to give a comprehensive outlook covering all aspects of filtration. However, the work can be grouped in two major categories, based on practical and theoretical approaches. All the experimentation and field studies conducted for establishment of engineering end design parameters and operational norms can be included in one category, whereas the theoretical investigations in mechanism and kinetics of filtration can be considered as of other category. Field observations provided valuable data on filter parformance but did not help in changing the established filtration practice to any significant level. Research on filtration mechanisms, however, gave a rational basis for the filter design and helped in developing new high rate filters varied in type and operation. Field data collected from these new filter are serving as feed back for further improvements in design.
+
+2.1 Filtration practice
+Slow sand filters, resembling more or less to natural filtration of water through ground strata and the  mechanized and more compact rapid sand filters formed the most common features of the filtration practice prevalent almost all parts of the world till recently.
+2.1.1 Slow sand filter
+
+ This is an earliest and simmplest type of filter with no requirement of any mechanical appliances but the filtration rate is very low and therefore is more suitable  for rural communities where plenty of land is available at cheap rate. In a report of W.H.O., Huisman (1970) gave detailed account of the design procedures and suggested methods for their effective operation and control. Use of fine sand (effective size of 0.25 te 0.35 mm) with less restriction on uniformity in size (uniformity coefficient of 2 to 3) is main design feature in such a filter. This reduces pore size and enhances simple straining of the suspended particles in the filter media. Formation of a surface biological mat called as ‘Schmutzedecke’ was considered to be very important for effective filtration in such filters. Chemical pretreatment to water was not  recommended for these filters due to possible interactions in the ‘Schmutzedecke formation’. As a result, these filters were operated at exceedingly low raes of about 133l/hour/sq.m. Agrawal (1973) brought out falacy in preventing pretreatment to water supplied to these filters and showed that the filtration rate can be increased upto 1000l/hour/sq.m. Thus relaxation in operational restraint helped in augmenting capacity of existing slow sand filters.
+
+2.1.2 Rapid sand filters
+In rapid sand filters, also called as mechanical filters, coarser and  more uniform sand media (effective size 0.4 to 0.6 mm, uniformity coefficient 1.3 to 1.7) is used and the filters are equipped with mechanical backwashing facilities. This is the most widely adopted filter system and major part of the research and operational work in water filtration is on this filter.Fair et al.(1968) discussed the design of such filters in detail. The filter is designed for the filtration rate of 73.5 to 98 lpm/sq.m. and the filter run is terminated when the headloss through the filter reaches maximum allowable value which is about 250 cm. Filter is then backwashed by upflow of wash water with or without auxillary air scouring.
+ Unaveidable  stratification of bed due to backwashing is a major drawback of rapid sand filter. In this stratification, finest sand comes at the top and gives a fine to coarse grain grading with increasing depth. As most of the turbidity gets arrested in the top few cm of fine sand, the filter gets choked much earlier with consequent increase in headloss and henca the filter is required to be backhwashed even if lower sand layers are not clogged and are still capable of removing turbidity. 
+
+2.1.3 Pressure filter 
+This filter is a slight modification of rapid sand filter. It operates et somewhat higher rates than rapid sand filter as the water can be forced through the media under pressure. Due to requirement of large and expensive pressure tanks, their use is generally confined to small water treatment plants like those of industries and swimming pools. 
+
+2.2 Develonment of filtration theory
+
+ Based on the extensive field observations and  data collected for the slow sand and rapid sand filters, norms of design and operation were decided mainly on the basis of ensuring better filtrate quality and high rates of filtration were thought to be detrimental to filter efficiency. However, increasing research in the filtration theories revealed functioning of slow sand and rapid sand filters and suggested new possibilities of improvenent. 
+
+ 2.3 Theory of filtrebion 
+Iwasaki in 1937, explained removal of suspended partioles in filtration on the basis of first ordeer depth rate kinetics.
+ - dc/dl=lambda c
+ where the filter coefficient A, setounted tox combined , 2
+ - affect of all cther porsneters except oonountration of 
+ auspbrided particles. The proposed equation wae based on 
+a wet “is observations and wes purely of empirical noture. 
+a 7 However, in the field of cheniorl engineering, theeretical = - 
+C ,  derivations for filtretion of ceresole particles. kkrough 2
+ fibrous filters have shown sindlar correlations, The
+ , agsunpbion in such derivations ie thet the total removal 2
+’ ia contributed by individucl fibres for in conse of granulex
+ cage by individuel araina) ani that an individuel fibre 
+Le  or-gpain offeatively removes 211 partiches from a certain ;3 péicdntage of ite projected ores sonfrowbine the flow. ‘
+ Ths Lilter coefficient A, for such eir filter con be Oo
+ - computed (igrawel, 1966) by determining number of grains . |
+2 “in the unit depth of filter media ond removel efficiency 
+ of each grain ag follows.
+ . where K ig factor éesaribing interference affect by 2
+L neighboring graine in 2s packed bed.
+Re ° Stuphielty of logic in Iwasaki’s forruletion geve 2
+ee ce , , 8 & stxbue of reference feene for further rescarch in the 2
+ area of water Filtration ond investigations were Hduinly
+4 . cirgoted to determine ud prediet the velue of LALbex 
+ coelitelent x, under given sat of condetions. Howevel,
+ ‘ ; obeérvabions iby dgrowal £1966) indiosting dependence of A 
+ om congentration question the wilidity of Twasadts equation, 
+2 and suggest neseselty of further modification. in this very
+ ° mo Beb (2969) introduced time as en Slai¢tionel rate 
+- Pecraneter amd deseribed the rekwtionsiip as tote], 4iffer- 4- wherg A’ ke a modified filter coeffioient-with dimensions
+4 of a - The chenge in the influent concentration with 
+e, o Pine Ae gudite ‘fortion wiler Meld conditions, birt such a- |
+D chime! genenanttys doea not follow a predictable epecific )
+ , ‘tend ana as such incorporation of it in the Inasaki's _ .
+ equation would sexve = little purpose due fo difficulty in
+ detexmining a 
+Q tt | .. Patwardhen (1973) suggested a new Filter ceffi~ ;
+ ean 'E! widow he defined as the freetion of suspension ,
+ “ concentration removed at eanh corbuct of at each grain
+ across the’ flaw direction. The parameter is suited to - . 2
+ue " mmitimedia, filters where different-geain sims erie’ used, “E
+. “8 as the soeteietent Bwthit te independen’ of, wilike A. me
+However, consideration of unit step-lengiti as amit ae = - 
+ . avain diameter a9e8 not seem to be appropriate as the
+4 - rotovalat one grain would be « random phenomena and. may %
+ “ , ; “not represent the removal in the uniform areanuber media. 2
+ . éverage value of B avoids such diffieulty and. canbe used 4
+. advantageously for the multimedia filters, Still, as the , 2
+| . A as the coefficient used by most of the investigators, =
+ "tts use wiki be preferable for comparative etudigs.
+q . “ 4s the filtration is basiesliy o phreicochemical 2
+ , Biieers, #LL the relevant perameters affect the value 
+be ° oF" ASiyd make ite prediction very difficult. Phe size, F
+aan tee UCR IIT Sa Ll cee creer  oe ernA
+ shape and neture of media greinge and suspended floc |
+particles, operational parameters like filtration rate and |
+ temperatum, influent water characteristics Like pH,
+7 alkalinity, “pecific ion concentratione and viscosity, all
+ influence the filter efficiency and their combined affect ;
+i. as Supposed to be imeLuded in the value of A. Moreover ag .
+ flow through the media is governed by porosity of the bed, “A
+  Sogeccon changing during the filter run due to deposition
+ , of snepended particles and subseauent change In media 
+ , properties. — 2
+a the vinitial filter coefficient A indicates the 3
+al filter efficiency under clean bed conditions where the 
+. media structure and properties can be determined with
+ somewhat more accuracy. The particle removal mechartans ;
+7 daveloped for explaining filtration phenotienon are
+  therefore bused on the relation betweer various parameters ..
+ ari the A, value. |
+ " O'Melia and Stumn (1967) conceived filtration as
+o a two step process, the first beiag transport of particle ;
+ from the bulk of water in the pore space to the grein
+L sarface and the second and subsequent step being the 2attachment of the particle to either the grain surface or
+
+to the particles previously deposited. Particle transport .
+le a physieat process and is principally affected by thoge
+. peraneters which gover the masa transfer phenomenon,
+
+| Parvicle sttachment, horevyer, i9 basically a chemical process
+
+ant is mainly influenced by surface properties of media and
+
+- ingluent weter characteristics, 
+. Barly offorbs in explaining the filtration theary
+
+eo by Hegen (1904), Fair and Geyer (1954), Henn (1957) assused
+~ mechanios? straining or simple sleving action as the main
+
+. removal mechanism, accordingly, a filter bea i8 considered
+to ba & get of sieves placed one below mother with opening }
+Siges equal to pore Siges which ure of the sane orler ag ,
+. Qvein siges. Thus the pores in the bed are @enedderad sas ,
+two dimensional openings instead of considering them as . ,
+ continuous ceylliary chamels. Li the size of # particle
+
+oe ite ony one dimension is Larger than the size of the
+
+* pore, it is likely to be arrested. Removal by this ,
+. phenomenon then, depends only on the sige of madia graine
+
+at the partiole size distribution of susp enaion and is
+not affected by any other physicochemical paraneters or ;
+. ;
+a operating conditions. In a filter with sand effective4
+ dtemeter of 0.5 to 0.6 mm ag is usuel in water filters,
+ the pore effentive alge ida alec of the order of 100 microns 
+ whereas particles or flocs to be retained seldom exceed
+ 36-50 mierons (Agrawal, 1966). In oase of coarse to fine
+ filters iike duel and aultimedia filters, surface pore
+ openings are still lerges and aleving action seems to play
+ & negligible vole, Hall (1957), however, pointed out thet
+° even though everage pore size in the filter is much Larger
+than the porticles to be obtained, there are sharp narrow
+. . corners which cat trap still smaller particles. Based on
+ nig analysis, Jgrawel (i966) showed that clean bed filter 
+Noe * eoefficienk due to straining, (A,? st 288 be expressed as }
+2 . follows |
+ eg 2 395 4272 g~5/2 
+Yevertheless, ssaumptions made in Hall's aprrogeah,
+dike uniform distribution of suspended perticies over .
+ witice oross~sections of pore spaces and absence of anny
+ viscous forces in the flow regime, are not dustifishle,
+ . Agvawal+ (1966) drew ettention to laminar velocity diakri--
+bution and diversion of major flow away from corner Spaces,
+whieh suggested that straining alone oannet explain the 
+removal of turbidity in the filters.
+teeter see sevearnarnannarnetacangnan anne aeescacatamnantantantentnt MEME EESEIROE AA nat ees mmm 
+’ Consideration of pore spaces as shallow settling 
+ ;  basins with Low overloading retea, igs a logical extension ; 2
+ of pretreatment mechantem. If Bong's anglysia (lene end
+
+  Vong, 1952) anelysis for settling of aeroaol perticles 
+Bo on a fibre filter fom homizontally flowing ges streams, ts }
+. applied ag Lt is in waters filtration, filter ooelfietent ;
+  due to settling hesones  |
+ . Ad = 8 Cn eG = ast 2 — Ss 2 as . |
+re | Be the equation is derived for hoviszontel, flew - 7
+* ¢ts applicability to down flow Fi. ters' His Saaw quatre 2
+ by dgrawal (1966). Ivee, however, supported Ae uy ce ;
+ asserting wonvertical flow through hed ‘WEpLIM ion ana! %. on . a
+  presence of low velockty sonea Zama mling ‘settle. adcotding |
+to Stokets Law, oe 
+ #tebateie aud Spielman (1973) colmpaved motion
+ induced by gravity with thab sroduced by bydzotdinamical Ly
+ * Anduced conveekive action and developed an expression for
+ | @ingle collector officlency teking dato coneiderstion ald 2
+ external forces aching on a suspended. partinle. the 
+ xigourous, mathematical treatment therein, helps to ttider. |
+_ stand tyjie of intoraction of different forces but does net eeBo a, 19
+ae mm, 
+= nel GN Bbtermining contribution to Ao ty gravity settling =. 
+e Cat a Under leniner PlLow candi tions prevailing in water
+So 's $iiten, beviding of etream Lines duping flow around spherical 
+e -  lgbedins dethge them sloser to grain surface at some points. "
+- “Sc ciigipaided particles flowing along stream lines may touch wt
+ _ the grain at shone points and get removed from the flow. ;
+e . . Eivietency of single spherical grain due te such inter. - 2
+Bo - caption taehova by Agrawal (1966) to te dependent on 
+ie Ba Anbereeplion javineter E ea follows. 
+a me ; a '
+e. Se qos ER wher R = x
+= ETE ets tt 
+ee oe Stein (1040) attributed major removal. to the 
+c .  anteredption PHenomenon desexibed by him agiehawes contact.
+. . Expexinentel evidence by Teor and. Ives. €1960) an Yao 
+ao .  , . (1968) reloted the. venoval.. efficiency” te the intexee sition 3
+B -.  feboneter, Filterecefficient derived tres the above —
+. .. "uu éguation agrdes withthe concept of probatility of removak, 
+So | “Hdggested by Stein (1940) ce
+ WE a
+fe Ss A. OX 3 , . 
+oe thos a 5
+me Sag mi 2 2.4.4 “impaction
+S  . Due to inertia, suspended particles may continue ;
+E te travek in original diveetion, even though otream Lines 
+- curve round the filter grains. As a result, they may cross .
+3 . the sbreeu Linea and subsequently collide with the grain,
+e Effect of iinphttion was quantitatively ascertained by ,
+. .. Davie$1952) using inertial parameter I, given aa follows,
+Be 2 a2
+2 Cay
+oo a a 
+tag Ivem (19603, Yao (1968), Ison (1967) and
+be agrawal. (1966) showed thet in water filtration, due to Tow
+E *
+a . _yelooity of flow, high viscosity and Large collectox grain
+a didmieter, the velue of I ie low and the removal. by inertia 
+Be "244.5 Daftusion "
+So the transport of very swell particies in a woving 
+i oo Fluid occurs due"to convective diffusion which is combin~
+e ation of two different mechanioms., MMrst is the Brownien
+E random motion of.perticles due to thermal energy of
+S hurrtinding water moleoules. Whereas the second. te due oo
+se to entrainment of particles in conyeetive flux of flow. 3
+ot a ae Levich (1962) developed equation for determining single
+4 collector efficiency (4) with Peelet Number (Pe) as 2.
+- . dimensiorLess pareneter representing combined! convective
+2 diffusion |
+- By = 4,04 Po 3
+S . It hae been shown that the diffnasion mechaniam is signi- .
+& - ficent only for particles Less then 7 am in sige. ws
+foe 2.4.6 Hyduodyomnio sotion 
+ , * 
+OO, ime to norspherical and deformable shape of
+ particles and nonurriform shear field presents in the filter 
+. pores, particles are subjected to mbslanced forces Leading
+e . to their rotational and lateral movements (Ives, 1971). 
+-_ These hydrodynimic motions may displace particles acrosa 3
+ atreamiines and neurer to the grain surface.
+e " 24.7 Gyversl. transport mecheniene — 
+4 aol These trengpert mechenious can be roughly
+L aatimated Lor given paraneter values bub their combined
+2 effect. cannot be evaluated as they may act siimdtancously ;
+
+i
+ ond may overshadar each othemeffecta, Nevertheless
+
+ relative Slenificante of different mechantans oan be
+. revealed ‘a9 theix dependence on physical and design “
+ - parameters is known, |
+ 2.4.8 Attachment mecha oms
+ Strictly speaking, attachment mechaniam should 
+ confine only to the type of bonding between the particle |
+ . and grain wurface th as it is generally token only te 2
+7 . distinguish fromm dong range trengport mechaniams, forees 2
+ é active in the immediate vicinity of the groin surface are ,
+a “leo considered responsible for final attachmert, ives 2
+. . (1971) indiented thet double layer interaction, molealar ?
+ foyces and motjudl adsorption are main forces of this 2
+- category. Stenley (4955), Davis end Borcharat (1966) and
+. OMelia and Stamm (1967), concluded that electrostatic end 2
+chemiesl foream and reactione at surfaces play an achive 3
+ role in attachment, Agrawal (1966) whowed that these 2
+ mechanisms alone do not have any significant contribution |
+ . . to the removal due to their oxiremely low ranges, however, 
+ their vole in improving attachment cannot be redivted,— |
+. 2.4.9 Double lever interaction
+
+ dgcawal (1966) ond Ivea (1971) concluded that
+
+ under normal’ conditions of water filtration double Leyer
+
+7 repuisiom forcea are not significant due ta extrenely small
+
+i range uf ection. Fitgpatric and Spielman (1973) developed
+
+ oriteria for determining relative tmportance of double |
+layer xepul sion in rewoval mechanisms, which they considered
+
+ ae tha ratio of double layer to Londen attraction forces
+ah the closest approach of a particte on trajectory of .
+ virtunl capture. They observed that if the value of a 2
+ dimensionless fonction [ (expressed aa funtion of three |
+va dimensionless groups representing double layer repul sion,
++» adhesion and gravity forces) ig lees than 0.2 then double |
+ Layer repulsion is negligible,
+- , 2.4.10 Holecpler forces 
+ London vai der Waals forces between two molecules 
+ show that the attraction foree varies inversely ae the 
+ eixth power of separation digtemce, Hamaker (1937)
+
+ . axtended the concept of molecular forees to those in two
+ solid particles ia space or vacwa, ;
+in a i 
+ 24
+
+ whorein &' is the Hemeker's constant, d, and 4, ate ddamsers .
+of the solid particles end Xap is the minimum distance
+
+ between the two particles. Using Hamaker'a approach,
+
+ Gragory (1964) concluded that moleeular forces play &
+
+subordinate role compared to electroiminetic repulsion in
+
+ filter systems, tlackrle and Mackrle {1961} attributed
+ major removal to the adhesion space around grains due to
+
+surface molecular forces. agrawal (1966) and Ives (1971) .
+ gid not agree with this explimetion se,in their opinion
+
+ . Hansker's conatant used was too high. 2
+se . 2,4,11 Hlectrokinetic phenomenon
+
+ *
+Helmholtz (i879), Pinst analysed the slectrokinetic
+phenomenon for flow through 48 capillary fube and showed
+. that the etreawing Liquid displaces positive charges of the 
+ . water moLeqles along the walle (due to cation concentration 2
+ near the negeativaly charged surface} ond gives tise to an .
+. electric potential along the tubo. Based on this theory, ,
+ Smoluchowasl. (1914) developed an expreasion for the electro~
+
+ , motive foree arising frow streaming flow im a cylindrical 
+ capillary .
+ 5 “Lopea 25
+’ dgreval (1966) emphasiaed that the potential |
+ éeveloped in the filter due to this phenomenon ia over the 
+ 7 ‘entire depth of the wedia and ite influences the removal °
+ of suspended particles. Under natural conditions, the
+. suapended particles posseas nagative charges, whereas after 
+C ccaguetion they may possesa minute negative or even
+ _poeLtive. csherges. Movement of these charged particles .
+ theough the pore spaces establishes a three dimensional 2
+ electric Fielé due to interference with media ta bulk |
+ . potemtial graiiant and space charge effect. Based on 
+. . . Kraemar-dabnétone's (1955) eaualysis of electrostatic forces,
+nt . he developed an eleatbrukinetice model for water filter and |
+. » expressed the clesn bed filter coefficient due ww this 3
+ , phenomenon ae follows,
+ ay a Etat pie Ody 5,3, Ser, .
+s % 4, ¥., ¥.
+’ where C is the concentration of the suapenied particles by |
+ volume fraction, Oy and 4 m ote seta potentials of particle
+ - and media grains, K is a conversion factor amd Ras Ky are |
+ - eonstants varying probably.ty with enly tempersture and 
+E ‘Ybhile composition of water.
+ . The study already broughtout etxeng dependence
+i. of suspension end media surface charges on he overail26 
+ wemoval process and suggested possibility of improving
+ filtration by using new aultable types of media. , 
+ 2.5 Qvereli filter coefficien’ due to different mechanisms
+
+ Various mechantama proposed for explaining filtration
+
+ efficiency indicate quite different relationships between
+
+ filter coefficient (O'Melia end Stum,1967), and major
+
+po physical parameters like 4.5 Hy ¥ besides introducing several) 
+ other new parameters. Though conditions for predominance .
+ of a particular meckaniom have been investigated byimany
+
+  wortern and clessified by agrawal ( 1966), from practical
+
+*. ah  2 2 . ‘
+ifs point of view, simpler method for evaluating overall L121 tev ;
+i * A x a s 2 2 =
+
+Po coefficient ie requived. As mentioned earlier, contributions
+ by verious mechanieme cannot be strictly additive. Yao et al. 
+7 C1971) introduced a collision efficiency factor to combine
+
+ ‘ effects due to sbtachment and tremsport mechanians.
+ 26, LSU =2) ane 
+. gi a 7
+ a .
+é The gingla collector efficiency, 7, is aggumed to 
+7 be only an additive effact of tremapork processes whereas ¢,
+E oollision efficienoy factur, is taken to represent overall
+effect of attachment mechanians. . The method of indirect deductive evaluation of
+
+coofficient € is, however, vot reliable. Because values
+
+of different constents in the proposed formae are derived,
+
+in most cages from experimental data and their use may ;
+ overestimate contribution dus to transport mechanisms and
+
+hence reduce the value of &.
+
+ 2.6 Effect of clogsing on filter coefficient
+
+ Ae the suspended sclids get arrested in the
+
+ °  filter, media characterigtics like grein size, porosity, |
+ . pore gives ang surface changes change gradvally due ta
+
+vt . deposition of solids which effects the filtration efficiency. |
+ .« Change in porosity due to deposits is measured im terzis of
+
+ , epecific deposit which is expressed as a fraction of total 2
+- - wolume of pores in the media layer occupied by deposits. 
+ inorease in specific deposit during filter run . |
+ affects the filter efficiency by cshenging the fitter ’
+coefficient. Tingar relationship beiween A andi o proposed ,
+ by Iwasaki C1937) and Stein. (1940) indicating eontinuous
+
+ . increase in A with c was inadequate to explain reduction
+
+in A towards end of the filter rm. Ives (1960) proposed
+
+; & modified equation as follows hy taking into consideretion
+
+shearing of deposited flocs due to inerease in interstitial
+
+a velocity and subsequent reduction inA. oo , =A +0 - Je.. . | 
+e Oe Aig FM 2-6 
+Ba , . ie A in the above equation is the clean bed 
+Bo. ot $hNttel filter soerficient and C. and @ are system constants.
+- Forties? research by Ives and Sholji (1965) related constants Ag,
+e C ana # with three main physical parameters of filtration ag. ;
+ follows »
+a . 5 4
+
+ Pr Fe tmnetnnpnace
+
+Ee ONG 2
+
+2 a, ve
+wee a, ¥ wire 
+ ef * a vp
+_ ‘ where K,, K, and K, are constants depending on properties
+Ba “ 4
+a of media end suspension and therefore require pilot filter 
+. shudies for their determinetion. As the relationships 
+a . proposed are based on laboratory experimental data of one
+o . “. ‘fivter system, theixy validity under different field
+e oo sonditions remaine to be investigated. Fox and Cleasby ‘
+b (1986) obsexved that for filtration of hydrous ferric floca,
+ Ives ‘relationships da not hold good. Agrawal (1966) |. 29
+
+doubted exponents of viscosity in these expressions.
+
+Dependence of A o oF oa aod ¥ is also reported to vary
+
+accoTiing to dowinant mecheniowe operative in the filter
+
+(O'Melie and Stumm, 1967). Morecver fer a given filter
+
+syetem, & method for estimating values of Ras K, and E,
+
+ within practical acouracy Limite needs to be evalueted,
+
+ Deo (1969) assumed umitorm comting of media graing
+
+ due to deposition of particles with subsequent increase in
+ grein diameter and change in geometry of the pore. By 
+ . rigexous analytical, approgseh, he derived an expresgion for 2
+ predicting filtex coefficlent, whare changes in shepa and
+
+ee , size of media greing and porosity of deposited materials 2
+ « were taken inte account. In attempt to develop & mogk
+general equation, Ives (1967) considered all effects due to
+deposition like increase tn grain diameter, decrease in
+ capillary size and inoresse in interstitial velocity, 
+i ‘ together and expressed a relationghip for A which was
+modified to following Yorn Byskidhankh {4b6e), , |
+ , ¥ % x
+
+Ae AG +BY O-D O ~%) |
+A , u 
+where b is a geometric constant relating to the packing
+the fihter graing, @, is the ultimate or saturation value 2
+. of specific deposit and y, 2 and x ara empirical exponents.ey * 30
+
+E ives (4971) showed thet his mathematical model explaing
+q many relationsnips proposed aarkier by different investi-
+iE gevtore, However, such flexibility in predhetion. by changes
+
+3 in values of exponents actually exposed the wealktidss of the
+= expression in accurate estimation of A. Tk is interesting
+
+ to note that Ae 48. used as ar miltiolying factor in new 
+S, equation, inetead of only as an eddition term in previous 
+E ‘ somiompiiiosl relationship. hia indicates. that change in
+ee ¢ filter coefficient alac depends on initial filter coaffici- 
+fs, ont which suggests that constants € end 9 in Ives previous 
+= , equation incorporate Re aa one factor,
+ 2.7 Heatiose Lheory
+e .
+2 Based om Koseny's equation for the ydrenlic
+_ grediont through clean granular filter bed, Garman (1997)
+e proposed & fathowing form of aquetion (Csbled ag Ko peny—
+7 Carman squetion). 
+- a L, 2 8% { 2
+E a 7 “gy"T & ey ;
+E . " £
+e . . where Ky ig @& shape factor whith was show by Caran to
+E i 
+os 4 tes ono ~ ae . zn 
+= heve value betWwedn 1.52 to 3.0; oe is the retio of actual 
+se isngth of flow path to the length (thickness) of nedis.
+oe, The fadtér (-@) is known as tortuosit factor ag 
+e . ; Ty 4 . a ineluded to incorporate the effect of sinuous flow path
+be ‘ in the media; 5 is the specific surface area of grains... ;
+ ' Beckie’ (1965) proposed a mathematical model for |
+ the change in surface area pex unit volume of matrix with
+. respect to three factors x, y and p. Mohanka (1969)
+ incorporated Mackrle's model in Kozeny~Carman equation and 
+ ohteined expression fox heedloes in clogged bed as follows.
+ff = +p gy a-%
+/ - Deb (1969) assumed uniform edaking on the grains
+ a during filtvekion and derived an expreswion ina the following 
+* Lorn.
+i = f&+at1 ~ 10%) iptg? 
+ where ( arid % ave empivies! constanta with values cf 3.2
+ , ani 13.3 respectively. Sekthivadivel (1972) discussed =
+- verdious such models for headlogs developient and coneluded ‘
+ . thet a general. method for predicting headLoss in filtration 2
+ . eonnot be formated Undess experimental and analytical “
+ techniques are developed to memmure various panameterd of |
+ the Kozeny-Carman equation.|
+7 2.8 Development of high rete filters
+ Development iia the fliter design practice, Bhoaugh
+ based only on increasing knowledge about removal mechanieme ,
+hag not gained momentum in many parte of the werld due to
+meterial scareity and relnetence to Gress established norms
+ to suit local conditions. ew norms and design procedures 3
+, Suitable for particular reguironients can be developed
+ directly from the filtration theory for making rapid 
+2 advencemant in adopting new filtration processes,
+  Comparative study of different types of filters ag ragards
+their foasibility, performance and economics 33 necessary 2
+i es to have proper perspective of present state of art in water 
+Ph.
+ « filtration,
+2 2.8.1 Uptlow filters
+; fo obtein desired coarse to fine atadetion of |
+ modia, the water is allowed to Plow in upren direction from .
+bottom to top of nomel stratified bed. Hinte (1964) ene
+Sait (4961) reported better performence of this type of
+ “ fliter over rapid sené filter. Dieper and Ives (1965)
+reported absence of surfaces mat Zoruation during aperation
+2 of upflow filter, However, problems like ineffective
+2 backwashing of Lower leyors and bed fluidization, together with major design changes and madia-holding grid requiremmts
+
+have given a setback to ites wide use,
+
+2 Dikfioilties in operation of upflow Filter
+
+resulted im the develupment of the biflow filters, In these
+
+filters the Piltxetion proeeads in both the upward and
+downwerd diractions with effluent Piping provided at a
+, dept of about 6.5 m below the top of sand bea, Al though 
+2 . ‘the drawbacks of upflow filter have been elimtnated an |
+Le these filters, complicated Piping and controls required,
+ “ make them nore sophistioated and expensive.  , |
+ . Patwerihan (1973) designed and gtudied torisontal
+filter in whieh the water flows horizontally through
+different vertical Layers of required sise graded media 
+2 separated by perforated partitions, Ag backwashing does 
+. , not. Gisturt the gradation and as horizontal flow improves
+the vemoval by gravity settling, it Le claimed to be supemtor
+
+to other types of filters, However, no field seale triais
+
+ heave been conducted on this filter so rar ang ay such, its
+ve performance is yet to be established by full scale tridks., Due to different inlet-cutlet comditions and partition |
+2 requirements the Pilter seems to bo suitable only for new !
+installations. |
+in these filters instead of flow direction, the ;
+ media gradation is changed such that the filtretion cecurs |
+ firet through coarse grained media end then progressively |
+2 theough finer media. ‘wo or more types of filter media |
+ with dlifexent densities are used for the purpose, and |
+. the grading is dane on the basis of equal hydraulic settling, |
+i = so that ever after backwashing,coarse grainad light material
+- remains at the top and fine grained heavy materials goes at
+
+* the bottom. For dual media filters anthracite and send,
+
+ and for trimedia Cilter anthracite, sand end garnet are
+
+- generaily used to form the coarse to fine gredetiod. By
+
+2 . achieving greater intermixing between anthrecite ang send
+
+; layers, wined media filters with better grading sequence
+
+ ean be dewigned. Low initial headloss duc to coarse media
+
+ and Tess headiosa development due to more uniform digtxi.
+
+- . bution of flee deposits then converrtional, rapid send filter
+
+; makes it possible to run these filters at high rates of
+
+flow xenging from 196 to 390 lom/sq.m. Gulp and Culp
+
+7 (1974) diseuseed various aspects of design and operationHomay other types of Tiltew like radial Filter,
+. voveble bed Filter, Jietommeeous filter and the like, with
+ aitferent trade names, ara in use, but they are other
+designed for treating apecific typa of suspension or heve
+very ama} capacities which restrict their use for public
+weiter supplies.
+Augmentation of existing water treatmant facilaties
+ean be done by elther new installation of treatment plant
+; » Of required Gaditional capaoaity or by converting the
+oxleting unite to Whigh rete vidte. Use of upflew, bitlow
+or nHorigontel Pilters for conversion of rapid sand filters
+. to bigh rete filters is out of question dae te ditferont
+ , design ant structural requirements for these filters, Dual
+ ma muhtimedia filters can be adopted for such purpose as
+be tae only major change in the system is the filter media.
+ch. Chodes between dual ang multimedia filters depends on many
+ue agpeets. Use of more than two media, definitely improves
+the gradetion of grain sizes, mut cost incurred in
+- procuring and processing differant media materiel mex
+oe wutweigh the mirgineal adventage gained by usa of“ie .
+ muh binedia Pilter dnstead of duel media filter. Fherefore,
+
+inspite of better design, wultimedia filter lage behind
+. duai metiia Filter as xegards practical feasibdiity and ;
+overall economy. 
+2 2.70 Desien of dual ond multimedia filters
+
+2.10.7 Rate of filtration .
+
+Ganley (1972) reported good performance fox |
+ three-media filtestion plants of sixteen cities, where the )
+vate of filtration wae from 123 to 246 lew/sq.m. Bostalh
+- art Robeok (1966) showed by laboratory and field seale
+
+me . experimentation that a dval media fiiter can be successfully
+
+ operated at & vate of 246 Ipm/sq.m. Laughlin et ab. (1968)
+
+ . ° studied performance of a full scthe mined medie filter in .
+2 Comparioon to rapid sand Lilter and found that mixed media
+
+filter can operate at a normal filter rate of 205 lpw/su.nm.
+
+2 .- and a peak rate of 326 lps/aq.a., wuich In emergencies cen
+be loaded upto a rate of 410 Lom/eq.m. Festerhore (41971)
+
+gave & vange of 82)to 410 lom/sa.m. for design of these
+filters. It was reported (Committee Report, 1972) that
+
+i ° flew rates ranging from 287 to 328 Ipn/sq.m, ave being
+
+. used in currant design practica,“ie .
+ muh binedia Pilter dnstead of duel media filter. Fherefore,
+
+inspite of better design, wultimedia filter lage behind
+. duai metiia Filter as xegards practical feasibdiity and ;
+overall economy. 
+2 2.70 Desien of dual ond multimedia filters
+
+2.10.7 Rate of filtration .
+
+Ganley (1972) reported good performance fox |
+ three-media filtestion plants of sixteen cities, where the )
+vate of filtration wae from 123 to 246 lew/sq.m. Bostalh
+- art Robeok (1966) showed by laboratory and field seale
+
+me . experimentation that a dval media fiiter can be successfully
+
+ operated at & vate of 246 Ipm/sq.m. Laughlin et ab. (1968)
+
+ . ° studied performance of a full scthe mined medie filter in .
+2 Comparioon to rapid sand Lilter and found that mixed media
+
+filter can operate at a normal filter rate of 205 lpw/su.nm.
+
+2 .- and a peak rate of 326 lps/aq.a., wuich In emergencies cen
+be loaded upto a rate of 410 Lom/eq.m. Festerhore (41971)
+
+gave & vange of 82)to 410 lom/sa.m. for design of these
+filters. It was reported (Committee Report, 1972) that
+
+i ° flew rates ranging from 287 to 328 Ipn/sq.m, ave being
+
+. used in currant design practica,2 As most of these filters are restricted to three-media type
+
+ garnet is genernlly used as the fine grained (righ density }
+
+, media for Lower-muest layer,
+
+2 Intermixing of wodis. vt the interface hes a
+
+, pronounced @ffeet on the. filtex performance ond selection
+
+of size ond depth of medin,depends to « mE jor extent on the
+
+degree of inteumixing desired, Most of the investigators
+
+. (Conley, 1961; Broseman and Malina, 1972; Habeelx. ar.
+
+ ; Eréigs} , 1986} foyor intersiving at the interface which,
+
+ae  according to thes gives uniform coarse to fine gradation.
+
+. Camp (1964) however, fevered sherp interface for desien of
+
+ * 
+ mich filters, ,
+; On the tess of plot vlent end full s06.9 plant
+
+- tests at Hanford, Gonley (1061) recommended use of t5 an
+
+2 . . layer of 0.43 mm effective size sand below 40 on dayar of
+
+ 0.9 ma effertive size anthracite For dual modin filters,
+
+- Serivener (1989) reported use of 13 to 22.5 om of silien
+
+send (0.45 wa effective size axl 45 to 75 om of anthracite
+
+2 . ; coml (1 pm genin size} in dual media filters. Bawnern and
+
+Hueng (1974) observed thet for tertiary sasteweter
+
+treatment, uae of 30.48 to 38.1 em depth of 1.84 am size )
+- anthrecite above 30.48 to 38.1 om depth of 0.55 ma sandE 39
+
+em
+
+ gives a betbex filter performance. Conley and Pitwan (1960)
+
+pointed owt thet selection of media grain sizes showid
+
+ depend on the type of pretreatment. According to them,
+
+i filter with fine send and very coarse antivvacite hee Lowest
+
+ headlose ond filtrate quality equivakent te any other hept
+
+; filter. Heuing (1969) suggested that proportioning of
+
+ different madin cana be done om the basis of following
+conditions.
+
+a m ;
+i ¢ &, é 
+ “at 2 ao
+ da ~ X
+; + Bo “sR
+
+ae and Xj + Xp + Xz = 100% So
+ where Eas dy amd a are grein sizes of differant media and
+
+kas ey wd 2, are respective Layer depths. However, he 
+“ . stressed the need of changing the proportion a8 required
+
+ie by pilot plant studies. Fhus it Bppears that selection of
+
+L grain sine and depth of medina still remains 2 matter of
+
+ juégement and mo rational basie is formileted yet for such 
+ design, ,
+
+ * #-10.4 Design modifications for igh rete filters
+ Calbreath (1968) discussed various aspects of
+
+ sodifieutiona in capacities of differant unites right Prort.
+
+ne | 40
+
+ dnteke wowke to aluar water reservoirs, fox comyersion to
+
+ high wate fRiters. Conley (1972) brought out iamertkence
+ of improvement in pretreaxtment while adepting high rate
+
+2 . filtretion. Culp and Suip (19°74) recommenied provision. of
+
+ surface wash farilities for euch filters.
+
+2.11 Operation an§ performace of dual and moltimedia
+
+2  Gonkey and Titman (1960) reported wide variation
+
+in performance of dual sedie Pliters with changes in the
+
+  var water chavecteristicos and chemical treatment. Mehenika
+
+be (1976) observed improvement in multilayer filter porformance °
+
+‘ with addition of polyelectrolytes to water prior to filter.
+ » Soxdvener (1969) stressed that high rate filtration process
+
+gepends upon inorganic coagulation, effiedent settling and
+
+ the use of @ nonionic filter aid.
+
+. Rimer (1968) aml Mohanka (1969) developed theory
+
+.  fox prediction of filter coefficient and headloss develLop- |
+ ment in the multimedia filters but use of Hohanka's equationg
+, wequire predetermination of exponents In the equation by
+
+pilot plant studies. Hany investigators lake (Gook, 19563
+
+ Conley, 1961; Zeaughlin and Duvall ,1968; Creft, 1971;
+
+ Mohanka, 1960) have conclusively proved better perforseames
+
+ of dual and multimedia filters «a regards filtration rate,S headlosa development and filtrate quality.
+
+a a Robeck at al. (1964) reported 99.5% B. colt. 
+f uehovel in filtering protreeted water through dual media. ;
+ ' #ibter as sompered te 90-98% removal in conventional
+i Process. Swiramalu (1975) showed ly laboratory Filter
+
+& oolum studies that cogl-send duel media filter is superior 
+ , to rapid aand filter in removing viruses. ;
+f , . It-appears from abeve, that further investigations 
+we are neceseary both im Piltration theory as well as design 
+ and operation of new Tigh rate filters for. better control “
+- * over the funetioning of filtere et high rate. — ;
