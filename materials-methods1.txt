@@ -1,0 +1,221 @@
+: 2
+
+Gye
+
+4, HATERTALS AWD Mernons
+
+4.1 Leborotery studies
+
+4.4.1 Experimental set-up of G1. pipe filter eolume
+
+An existing assembly of three 7.5 cm din. and 1.5 m. long G.I. pipe filter colums with a common feeding tank and other accessories was used for carrying out alnktione-
+2 ous filtration experiments on dual media and  rapid sand filters. Fig. 4.1 shows details of various components of the filter set-up, As seen from the figure, threaded praga tappings with 1.5 aa dia holes sre provided in the pipe filters at different levels for sampling and headless mearurenenta, The feeder tank with total effective copecLiy
+2 ". cE 133 liters is connected to the three filters through velve connectiona which disconect the tank from filterx during backwashing operstion. Variable speed stirrer was
+ provided ot the top of the tank to keap the flocs in suspension ont uniformly distributed Guring the filtration exporinents.
+
+Media filling in the filters was done as shown in the Table 4.1, Media depths in both the filters were arranged in such a way thet sampling points are at 15, 22.5,3O end 50 cm from the top surface of the media to facilitate study of top layer in the rapid sand filter and intermixing layer (22.5 - 30 om) in the dual media filter.
+
+Continuous draining technique was adopted to collect the filtered water samples from different fiiter depths without disturbing filter deposits or hampering the filter operation.
+
+As, more then 120 L of water sample was needed for turbidity measurement, a continuous rate of 5 ml per minute was adjusted for the sampling tubes so that the turbidity could  be measured after half an hour intervals. The headloss values weré noted from the manometer levels at every half hour intervals.
+
+Precalibrated rotameter was connected on the effiuent line of the filter to facilitate measurement of the rate of filtration. The rate was kept constant by manual adjustments of the outlet valve.
+
+ 4.1.3 Backwashing of the filter
+
+As the media expansion could not be observed due to opaqueness of filter columns, the filter was back-washed at a rate of 490 lpm/sq.m. by connecting filter outlet to direct pipe line through a rotameter. Backwashing was continued at the set rate, till the wash water contained no visible turbidity.
+
+4.1.4 How weber preparation
+
+Keolinite clay suspension.
+Laboratory tap water was used as a raw water for the filtration experiments. Keolinite clay was powdered, screened through 200 mesh and soaked for 24 hours before preparing the suspension of about 70 gm./L concentration. Measured quantities of this concentrated suspension were added to a plastic container and the mixture was mixed thoroughly with stirrer.
+
+Alum dosing
+
+Chemically pure potash alum Al2(SO4)3 FeS04,  24H20 was dissolved in distilled water to have stable alum solution of strength 10 ga/l. Appropriate quentities of stock solution were used for adding predetermined alum doses to the water in the plastic container.
+
+4.1.5 Experimental procedure :
+
+Pretreatment
+
+Many investigators have carried out laboratory filtration experiments with unsettled floc suspensions by providing constant stirring conditions. Although such an arrangement facilitates better control over elaborate feeding system, the suspension cannot be said to simulate the normal field conditions. The filtration experiments in the present studies were conducted for prediction of filter performance in the field. Hence, it was thought necessary to apply only settled floc suspension to the filters.
+
+Coagulation and flocculation of keolinite suspension was carrdied out in large capacity plastic containers with the help of variable speed stirrer and controlling the speed in accordance to that specified for standard jar test flocculation (Cox, 1964), The raw water turbidity and alum dose were adjusted to give flocs having different sizes and zeta potentials so as to get different suspension charactaristics for each experiment. The
+flocculated suspension was allowed to settle for halt an hour for removing large settleable flocs. The settled water was then transferred to the feeder tank. To prevent
+any settlement in the feeder tank, the suspension in the tank was kept under stirring conditions by providing variable speed stirrer. No significant agglomeration of flocs occurred due to stirring in the feeder tank and the suspension characteristics remained essentially constant during the filtration experiments.
+
+Filtration experiments
+
+For simulteansous filtration experiments on both the filters at high rates of filtration, the feeder tank capacity was not sufficient to continue filtration for longer time without refilling of the tank. It was observed that the filter behavior substantially changed during the refilling operation due to surges caused by sudden increase in the water level. Continuous feeding arrangement avoided surges but coused fluctuations in the suspension character.
+
+
+It was therefore decided to take shorter  runs of 2 to 4 hours duration with the objective of evaluating the clean filter behavior under different conditions as follows.
+
+1. Comparison of dual media filter with conventional rapid sand filter .
+In the first set of experiments, both the filters were operated simultaneously, the dual media filter at rates ranging from 196 to 392 lpm/sq.m. and rapid sand filter at a conventional rate of 98 lpm/sq.m.
+
+2. Comparison with both rate rapid sand filter
+
+In the secand set of experiments, rates of both the filters were varied in the range oF 98 te 400 lpm/sq.m. as to ascertain whether the difference in filter performance is only an effect of change in rate of filtration or otherwise.
+
+Experimental set-up of persplex filter column
+For comparing filtration efficiency of individual coal layer with sand layer of same grain size, experiments were conducted by assembling a small perspex colum filter setup. Two 2.5 cm dia. perspex columns with proper intet and outlet arrangements were connected to a common feader plastic coutainer of 50 Liters capacity. Both the columns were filled with 21 cm thick layers of coal and sand having a  same grain size i.e. passing sieve No. 14 (1.5 mm) and retained on B.S. sieve No. 18 (0.85 mm). 
+ Pretreated kaolinite suspension with different zeta potential values, prepared in accordance to Section 4#.1,4fa}  Iwes foal to the fllters and the filtration rate was kept constant at 294 lpm/sq.m. The filtrate turbidities of both the filters were measured simultaneously during starting period of filtration at an interval of 10 minutes. The consistent readings were analysed to detezmmine the filter performance assuming clean bed conditions.
+
+4.2 Field studies
+
+Detailed description of conversion of the filter
+
+Chaptex 3 includes many aspects of the field experimental set-up. Other relevent points are described as follows. |
+4.2.1 Sampling arrangements
+
+A perspex sheet 1cm thick and 0.3 m x 1.0 m. in size was fixed with an  iron frame in the wall of the right part of the dual-media filter to facilitate provision of sampling probes and to serve as a viewing window. Six  groups of sample tubes were fitted in the persplex sheet at 15 cm vertical interval such that lowest point matched proposed gravel- sand interface which was 37.5 cm above the bottom of the bed. The sampling tubes were taken 30 cm inside the bed away from wall to avoid any nonuniformity of flow near wall. Fig. 4.2 shows the sampling arrangement.
+
+Three tubes were provided at eath level with 2 cm clear horizontal spacing. One tube was for drawing samples, one for connecting to manometer for headloss measurement and the third was carrying a single cord insulated wire with piatinum electrode at the tip for measurement of streaming potentials. The tubes for collecting samples and headloss  tappings were of 3mm polyethelyne tubes closed at the end. Large  number of 1 mm dia. side holes were made near the end of the tube with the help of a hot wire. Such arrangement kept the rate of flow through the openings negligibly small preventing disturbance to filter deposits.
+Large number of openings also helped in having required flow through the tube for collecting 120 ml sample in 10 minutes, The semple tubes were kept continuously dripping
+at the same rate except during backwashing. Clogging of tubes was occasionally experienced, but cleaning from out side with the help of wire or gentle tapping was efficient to clean the tube openings.
+
+ For the platinum electrode, a 2 cm long platinum wire was soldered to the single cord wire and the joint was completely covered by thick araldite oo abding .
+
+4.2.2 Water level above the filter bed 
+ A sliding scale was fitted in the filter to rest on the top surface of media to determine ond maintain water level at 1.65 to 1.0 meters above the filter bed. During  the period of water shortage, discharge of other unconverted filters was adjusted to maintain the water level in the dual media filter.
+The rate of filtration in left half part of the beds operated on declining rate basis, was measured by means of a water meter located on the effluent line. The filtration rate in the right half of the filter having rate controller was indicated by rate of flow gauge, As the rate indication was governed by head of water level, over the discharge weir, a theoretical weir discharge as shown in  Fig. 4.3 was plotted based on actual weir dimensions and was used for checking the rate of flow indicated by gauge.
+
+After completion of the conversion, the filter was put into operation. Sampling arrangement for different layers as described in Section 4.2.1 was provided for the right half filter only. It was observed that the water meter connected for declining rate left half filter section satisfactorily due to shortage of space and went out of order frequently with damage to impeller blades by back pressure of water from clear water channel. As such, very few moaningful results could be obtained for this part of the filter. Alternative plan of providing a weir for discharge measurement was not found feasible and therefore bulk of the filter studiy was conducted only for constant rate filter part though both the filters were operating continuously all the time since comme peton 
+Initially, the filter was operated at a maximum rate of 356 lpm/sq.m, for about one month to test capability of such  filter and to arrive at safe, routine backwash schedule. Different filter runs with starting rates varying from 227-350 lpm/sq.m. were then taken and both  turbidity an and headloss development in the different layers were wond fomdde: generally at a regular interval of 2 hrs during the entire filter run. The first set of observations was taken g ong how after start of filter rum. This time was needed for the filter to get stabilised to give reproducible results.
+
+4.3 Test procedures
+4.3.1 Suspengion characteristics :
+ Turbidity :
+Turbidity measurements were taken by using Helliege turbidimeter (Helliege, Inc., New York) and Patterson Make Bod Turbidimeter (1) Zobel turbidity
+ For routine turbidity measurements of raw and settled water, the rod turbidimeter was used it when had a turbidity range of 7 - 1000 ppm on silica scale which was converted to FTU scale by calibration with standerd Formaline suspensions (Fart 1638 of Standard
+ Methods, 1971). It was observed that turbidity values taken with rod turbidimeter resemble closely with total suspended solids in the water. The rod turbidimeter operates 
+on the principle of obstruction of light by suspended and colloidal particles similar to Jackson turbidimeter though with somewhat less accuracy. As the settled water applied to filter contained flocs of wide range of sizes, it was hypothesized that rod turbidimeter gives total turhidity of water which includes turbidity imparted by large sized flocs also.
+
+(ia) Fine floc turbidity
+All the turbidity measurements for laboratory filter column studies, for samples collected from various depths of filter media in the field scale unit, were taken by using Helliege turbidimeter. Comparison of Helliege and rod turbidimeters showed that turbidity value obtained by using Helliege turbidimeter was always less than that of rod turbidimeter. As the Helliege turbidineter measures only the scattered light from colloidal and fine suspended particles, it was thought proper to express this turbidity as fine floc turbidity. Floc size analysis showed that turbidity due te floc particles of
+more than about 16 um size, is not truely recorded by Helliege turbidimeter. Therefore, the turbidity due to small and large sized flocs was differentiated on the basis of difference in turbidity readings of Helliege and rod turbidineters .
+
+ Hydrometric  size alysis of clay Suspension 
+For hydrometric size analysis, 10 gm portions of clay samples were soaked in 125 ml of sodium hexametaphosphate soluéion (40 gm/l) for 24 hours, then stirred with high speed stirrer for 19 minutes for dispersion of the particle the slurry was poured in glass sedimentation cylinders and was made up to 1 liter with distilled water, Hydrometer readings were taken for 24 hrs at time intervals as per described in the standard procedure (Test D422 Part 14, ASTM, 1949) 
+The particle sizes were determined by using Stoke's law with necessary hydrometer correction.
+
+ Specific conductivity
+
+A conductivity meter (Zies-Techn Verkatatten. Veilbeim Obb, Germany) having a range of  inbos was used for conductivity measurements ag per part of Standard Methods (1971).
+
+ Size distribution of floc particles :
+ size measurement was adie‘ with. the help of  inléstiscope having acenlometer arvangenend. .iie. oceulometer ae calibrated by means of a standard stage micismeter :
+e “(dapan}. Table 4.8 gives the calibration resulta.
+
+
+CALIBRATION OF OCCULOMMER =
+Micwogoone setting: 
+Objective 10%
+Eye pigea 10% :
+BY Zoom 2 :
+Total magnifiestion: 200
+Stehdabewthge- micrometer: 1 Division = 0.01 am :
+Full. divisions on | Gorrespoiding divisions sigge micrometer { on osceuloneter
+
+ One Pull Givieion om stage micrometer = 0.87 mierometer
+ The floc particles present in one field under microscope were counted with simultaneous measurement of their sizes by oceulometer. The range and mean values were computed from the data collected on three such independent separate fields,
+
+ Jar test  test Ploceuletion studies were comluoted in accordance to procedure given by Cox (1964).
+GeE.C. value for clay suspensions was determined by using Hydxogen ion saturation method as deaseribad by — Black (1965).
+
+' (g) Sete, votertiel
+
+ potential measurements were made using a dete Meter (Zete Meter Inc,, Rew Yorks), A Riddick tone  OVA plastic electrophoresis cell was used. The measurement was made by tracking a particle over a predetermined distence through a stereoscopic miarescope and the time taken was noted, At Least ten particles were tracked and the average time was used for obtaining the values of geta potential using charts supplied by the manufacturer. |
+2 Suitable temperature corrections were made as per the  instrument manuel. Streaming potential set-we in the dual media filter was measured by connecting the platinun alegirodes toa high impedence vaoums tube willivolimeter (Precision Phitiips, pe
+neter, Model PR 9405} having 2 mY divisions on the expanded scale, The willivoltawter was provided with manual temper
+
+2 . ature compensator and bigh impedance vacuum eyeten necessary to obtéin accurate measurement of small potential across the high impedanee filter syatem. Before use, the pH meter was calibrated sgainst 4 highly sensitive millivolt potentionecter tor interpreting streaming potential data, rate of filtration, temperature and headloss velues in different Layers of the filter were measured at the time of atreaming potential
+measurements.
+
+Bacteriglogical quality
+
+H.P.N. (Presumptive teat) and Standard Plate Ceunt  {ineubation at 3790 for 48 hours) were done accomding to  part 407-A and 406 of Standard Metheds (1971) respectively.
+
+2 (4) Other teats
+
+All the chamical tests of weter analysis were done as per the procedures (Standard Hethods, 1971) mentioned ageinet each test ae follows: Tote) solids ~ part 148-A,
+ Alkalinity ~ part 102, Caleiun ~ BDTA titrimetric method. ie part 110 0, Herdness and sulphate ~ part 110 ¢ an@ 156 ¢
+respectively. 
+
+
+4.3.2 Filter media
+
+Send and coal used for filter media were tested to @sgess their suitebility as 6 filter medias’ in accordance with Tentotive Standard Specifications fox Pil tering Matertel C1949}. Pox tegting of bituminous ooal, teat procedures suggested by Ives (1969) ang reported by Paramsivam ot at. (1973) were used, Abetract test procedures for some of the important Properties are given below.
+
+(a) Speeitio gravity
+
+Specifica gravity of media grains was foumd by fe standard pycnometer bottle neing Test C-128-59 Part 16
+
+A.S.T UH. (1967) procedure, The specific gravity of send and 0a were Found to be 2.65 amd 4.26 te 1,5 respectively. the selected coal had apeaific gravity of 1.3% to Laden The grain sige distribution of graded media was dictermined by sieve analysis using B.S. standard test sieve series In accordance to Tentative Standards (1949),
+
+Efiective sise and uuizormmty ocefficients were determined from siae.. distrilnybion plots on Log-pro hebility paper Por calovlating grain sizes of difterent depth Semples 
+from filter bed, Hasen's Count end Weigh Wethod (Tentative Standards, 1949) was ueed, ;
+we 
+ (c} Grain size ratio for cost and send media
+
+Based on tha conditions of equal expansion of bed during the backwashing and equal hydraulic settling (hindered settling) of the adjacent coal ang aeand greine (Fair et al.
+: 1968), the grain mize retic was decided. With the experimental average value of specitie gravity for cos (1,355) and sand (2.65) end the spherecdty values of 0.71 end 0.8 for coal and ond (Pair et al., 1968), the ratio worked out to be 2.483. Agcorlingly the coal and sand grains sizes were selected. ‘
+
+For dutermining specific surface of nedia. (in units 2 ‘. ox om” os” } the average headless values over different leyex depths fox lmboratory as well as field scale filter set-up were noted for clean bed conditions. Brom the woter temper ature, the viscosity velue was obtained, Tha porosity of conend send medio were assumed as 6.5 and 0,4 respectively based on sauple testing. These data were used in the Ro seny Carman equation ani uging Keseny constant as 5.0, the spscifie surface was oalculated, The rasults of many such expeximents  different time end teaperetures showed heh epeciivia surtices
+of cosl media of 1 nes grain sige ie ar high ae the specific surface of 0.5 am grain siae send end the velues lie in the range of 40.45 
+
+
+(a} £938 solubility
+
+More than 50 gm of composite sample was teken for testing. The sample was washed thoroughly with dietilied water to remove all dust and fine material, dried and
+weighed scourctely. The sample was then immersed in 10% (hy volume} HCL for 24 hours et room temperature, After 24 hours, tha sample was washed thoroughly with distilled
+water, dxied at 103°C for 1 hour end weighed. The parcent solubility wag determined from the lose in weight of the sample.
+
+—_ CR) Hanineds
+
+: Hardness of bituminous coal samples wae measured on Mohts scale of hardness by streaking the coal surface by different stones of standard hardnesses. It wae observed
+that different hardness values axa obtained if the direction of ptresking is changed. Minimum hardness values, so abtained, was used tke specify the hardaess of coal,
+
+(@) Burabidity
+
+The graded coal sample was placed upto o Layer thickness of 30 am in a 5 em dia. gless tube and was backwashed, to have §0% expaneion of the bed, corbinuously for 190 hours. The overflow wash water was passed through seperate container to trap any large sized coal graing washed away due te accidental digeturhances in the backwash system, At the end of washing period » the cosh in the tube was taken out, dvied and weighed. The lose in welght of coal wae expressed as percent Loss in weight due to attrition during backwashing.
+
+(8) Chloroform soluble
+
+Goal amuple weighing 50 gm was cleancd thoroughly by washing with distilled weter and waa dried subsequently .
+
+The sample wae kept in a glass tube and. 100 mL chloroform was allowed to pees through the bed at a low rate of 10 tpm/sq.m, repeatedly for three times. fhe chloroform was then
+ dissilled collecting the distillate t112 10 m1 remained in the flask. The concentrate was then allowed to evaporate in @ petri dish at room temperature and the residue was weighed. The weight of residue was expressed as percent fraction of coal seaple soluble in chloroform.
+
+(t) Phenol leaching
+
+As the main objection to phenol leaching from coal madia was the fomngtion of chloraphenolig compounds after chlorination of the sample, it was thought appropriate to
+use strong chlorine solution to determine the presence of os 105  shen] in leachate from coal filter. A clean cowl saaple was placed in the glass tube filter and was kept immersed in distilied water for 24 hours te give west favorable oo condition and contact time for leaching of phenolic substences.
+
+2 fiver 24 hours, chlorine solution was added to the drained agistiiled water and was tested for medicinal odore as the pranonca of phenla in esneantaevhions ag Low aa 0.007 mg/l alao ocnee streng medicinal ofera. The teat was abso performed on standard phenol solution with strength of Q.604 mg/l which gave positive result. The phencl] Leaching in field studies was dctenained on the olem Ialter bed at tae @tert of tha filter rum by keeping cos] bed in contact fou pariods varying from 30 einmetes to 6 hours.
+% A tore sophisticated test using 4~andnommtbipyrine indicator, with a sensitivity of 0,001 mg/l of phenol was ale) varcied out to extinate quantitatively the onmout of phenol leachate. Tn this methed (Part 222-0, Stendard Methods, 1971), the steam distilleble phenols react with jummnoaitipyrine at pl of 10.0 4 6.2 in the presence of potassium ferricyanide te form a colored antipyrine dye.
+
+his dye te extracted from aqueous solution with chloroform ex) the absorbance is meansured ab 460 my wavelength. The tests were performed on S00 mL portions of Tiltered water suaples collected wider clean bed conditions. Ew in tests no’ color formation #as observed even though similer eo tests with trace quantities of phencl also gave positive
+results.
+
+4.3.3 PBPilter operation .
+
+i (a) Bagkwash rote 
+
+Ressuremexnt of backwash rate was done by determining time required for rising the water in the filter, The water devel readings were taken on the soale fitted in the filter
+for the purpose.
+Expansion of the bed
+
+ During the sterting period the expansion of the fo bed was measured miulnly by actuel observation of rise in coal and sami surface levels from the perspex #indow. In  tae Later period of the study, a special tool heving seven : emall tin cups attached to a rod (as desoribed by Cox, 1964} was fabyiceted and used for measuring the media expension during beckweshing.
+
+ Mudbell Formetion
+Formation of miulbalis in the filter was checked by collecting the samples from different dapthe of the bed and washing them through B.S. sieve No, 10 (for send} ond B.S, sieve Ho, 8 (fer coal) ag deseribed by Fair ot aL. (49968}. Ho conglomerates renained above the sieves after washing ani, therefore, it was concluded that md balls wore not formed in the dual media filter.
+
+{d} Falter coefficient
+
+Filter coefficient A was calowlated from integreted forme of Iwasairi ‘sa equation (1937)
+ where o 9 and 0 are the influent and offluent turbidity mes eoncentretions and L ig thea depth of madia layer.
+
+Spaeific deposit at any time was calculated by guaming up the S fom each time increment upto the time in question. Fox expressing the specific deposit as a non-dimensional parencter, Hauing's wethod (1974) was thought to be wore regional and hence the settling of backwash weber in Innotf cones was tried. The slidge concentiryatian was agen to be between 9 to 10 x 407 mg/l, he vosults were Pound ta be similar if « conetent flee density of 1.02 ie used inetend of sludge concentration method.
+z, Spuaifie deposit so coleuloted, was expresded es fraction of bed volume cecupied by floc deposite,.
